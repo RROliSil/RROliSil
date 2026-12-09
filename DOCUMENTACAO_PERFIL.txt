@@ -1,0 +1,43 @@
+================================================================================
+DOCUMENTACAO DO PERFIL GITHUB - RROliSil (https://github.com/RROliSil)
+Data de Atualizacao: 09/12/2026
+================================================================================
+
+1. OBJETIVO DO REPOSITORIO
+--------------------------------------------------------------------------------
+Repositorio especial de perfil GitHub (RROliSil/RROliSil) responsavel por exibir
+o portfolio de projetos em destaque, tech stack e estatisticas do desenvolvedor.
+
+2. REGRAS DE NEGOCIO E PADRAO VISUAL DOS CARDS EM DESTAQUE
+--------------------------------------------------------------------------------
+- Todos os projetos em destaque seguem rigorosamente o mesmo padrao HTML:
+  <table width="100%"><tr><td><details><summary>...</summary>...</details></td></tr></table>
+- Cada card exibe:
+  1. Icone 32px (alinhado com align="absmiddle") sem expor marcas privadas.
+  2. Titulo em negrito e resumo de 1 linha destacando o impacto pratico.
+  3. Badges shields.io no estilo flat-square finalizados pelo botao
+     "Ver detalhes completos".
+  4. Descricao expandida com secoes estruturadas (<h4> + <ul>) e botoes
+     for-the-badge apontando para repositorio e documentacao tecnica.
+- Ordem oficial dos cards em destaque:
+  1. Regz App (SaaS Full-Stack Cloud-Native 24/7)
+  2. NatalBonecos (Ferramenta desktop Python para montagem frente e verso 300 DPI)
+  3. ExIntegrakao (Central desktop C#/.NET 10 para avaliacoes praticas de Excel)
+  4. Scanner (Robo OCR autonomo em Python para organizacao de termos de TI)
+  5. Rogue Frog (Jogo Roguelike Arcade Mobile Android publicado na Google Play)
+
+3. POLITICA DE PRIVACIDADE DO PORTFOLIO
+--------------------------------------------------------------------------------
+- Nenhum repositorio publico ou card do perfil deve conter nomes de empresas
+  privadas, logotipos corporativos internos, senhas reais de producao, CNPJs ou
+  nomes reais de colaboradores.
+- Todos os projetos de produtividade corporativa (NatalBonecos, ExIntegrakao e
+  Scanner) utilizam identidade visual generica, configuracoes parametrizaveis e
+  dados ficticios em testes e documentacao.
+
+4. ESTRUTURA DE BANCO DE DADOS
+--------------------------------------------------------------------------------
+Este repositorio de perfil e puramente estatico (Markdown + assets) e nao possui
+banco de dados proprio. Cada projeto listado mantem sua propria documentacao
+de regras de negocio e modelo de dados em arquivo .txt dedicado.
+================================================================================

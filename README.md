@@ -83,7 +83,165 @@
 <br/>
 
 <!-- ========================================================= -->
-<!-- CARD 2: ROGUE FROG                                        -->
+<!-- CARD 2: NATALBONECOS                                      -->
+<!-- ========================================================= -->
+<table width="100%">
+  <tr>
+    <td>
+      <details>
+        <summary>
+          <img src="https://raw.githubusercontent.com/RROliSil/NatalBonecos/main/assets/icon.png" width="32" align="absmiddle" alt="NatalBonecos Logo" />
+          &nbsp;<strong>NatalBonecos — Montador Frente e Verso de Bonecos de Natal (Desktop)</strong>
+          <br/><br/>
+          Ferramenta desktop criada para facilitar muito o dia a dia dos colaboradores: arraste fotos e gere PDFs 300 DPI frente e verso alinhados sem precisar de softwares de design.
+          <br/><br/>
+          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+          <img src="https://img.shields.io/badge/CustomTkinter-1F6AA5?style=flat-square" alt="CustomTkinter" />
+          <img src="https://img.shields.io/badge/Pillow-0EA5E9?style=flat-square" alt="Pillow" />
+          <img src="https://img.shields.io/badge/ReportLab_PDF_300_DPI-EF4444?style=flat-square" alt="ReportLab PDF 300 DPI" />
+          <img src="https://img.shields.io/badge/PyInstaller_.EXE-10b981?style=flat-square" alt="PyInstaller" />
+          <img src="https://img.shields.io/badge/Facilita_o_Dia_a_Dia-16A34A?style=flat-square" alt="Produtividade" />
+          <img src="https://img.shields.io/badge/%F0%9F%94%BD_Ver_detalhes_completos-1E293B?style=flat-square" alt="Ver detalhes" />
+        </summary>
+        <br/>
+        <hr/>
+        <p>
+          O <b>NatalBonecos</b> é uma ferramenta criada para <b>facilitar muito o dia a dia dos colaboradores</b> em ações de RH, endomarketing e confraternizações — eliminando horas de edição manual em programas gráficos (como Affinity ou Photoshop) e permitindo que qualquer pessoa monte e imprima bonecos personalizados frente e verso em poucos segundos.
+        </p>
+        <h4>🎨 Experiência Prática &amp; Produtividade (<code>CustomTkinter + TkinterDnD2</code>)</h4>
+        <ul>
+          <li><b>Grade 2x2 com Drag &amp; Drop:</b> 4 slots independentes com arrastar e soltar fotos ou seleção por clique, permitindo repetir ou combinar personagens livremente.</li>
+          <li><b>12 Opções de Templates Combináveis:</b> 4 personagens base (<b>Papai Noel, Duende, Grinch e Árvore de Natal</b>), incluindo versões prontas com mensagens festivas (<i>"Boas festas !"</i> e <i>"Feliz Natal !"</i>) cujo texto permanece legível mesmo no verso espelhado.</li>
+          <li><b>Ajuste Interativo Duplo (Foto &amp; Molde):</b> controle fino de posição, zoom, rotação (<code>-30°</code> a <code>+30°</code>), espelhamento horizontal, correção automática de orientação <b>EXIF</b> de fotos de celular e edição ao vivo da máscara oval do rosto.</li>
+        </ul>
+        <h4>🖨️ Motor Gráfico &amp; Impressão Duplex Perfeita (<code>Pillow + ReportLab</code>)</h4>
+        <ul>
+          <li><b>Alinhamento Frente &amp; Verso Automático (300 DPI):</b> gera PDF A4 com 4 bonecos por folha (trocando colunas e espelhando a Página 2 automaticamente para encaixe exato na impressão frente e verso) ou 1 por folha (8 páginas).</li>
+          <li><b>Guias Vetoriais de Corte (~3 mm):</b> contorno pontilhado decorativo ao redor de todo o boneco (chapéu, rosto e corpo) para facilitar o recorte manual e disfarçar microdesvios da impressora.</li>
+          <li><b>100% Offline &amp; Portátil:</b> empacotável em executável único (<code>.exe</code> via PyInstaller), pronto para qualquer colaborador usar sem instalações complexas.</li>
+        </ul>
+        <p>
+          <a href="https://github.com/RROliSil/NatalBonecos">
+            <img src="https://img.shields.io/badge/Ver_Repositório-RROliSil%2FNatalBonecos-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="Repositório NatalBonecos" />
+          </a>
+          <a href="https://github.com/RROliSil/NatalBonecos/blob/main/ESTRUTURA_E_REGRAS_DE_NEGOCIO.txt">
+            <img src="https://img.shields.io/badge/Documentação-Regras_de_Negócio-0EA5E9?style=for-the-badge" alt="Documentação NatalBonecos" />
+          </a>
+        </p>
+      </details>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ========================================================= -->
+<!-- CARD 3: EXINTEGRAKAO                                      -->
+<!-- ========================================================= -->
+<table width="100%">
+  <tr>
+    <td>
+      <details>
+        <summary>
+          <img src="https://raw.githubusercontent.com/RROliSil/ExIntegrakao/main/assets/icon.png" width="32" align="absmiddle" alt="ExIntegrakao Logo" />
+          &nbsp;<strong>ExIntegrakao — Central Automatizada de Avaliações de Excel (Desktop .NET)</strong>
+          <br/><br/>
+          Ferramenta construída para facilitar muito o dia a dia das equipes de RH e recrutamento, automatizando provas práticas de Excel com proteção total dos templates e salvamento automático via COM.
+          <br/><br/>
+          <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
+          <img src="https://img.shields.io/badge/.NET_10_WinForms-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10 WinForms" />
+          <img src="https://img.shields.io/badge/Excel_COM_Automation-107C41?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel COM" />
+          <img src="https://img.shields.io/badge/SHA--256-0F766E?style=flat-square" alt="SHA-256" />
+          <img src="https://img.shields.io/badge/Dark_Mode-334155?style=flat-square" alt="Dark Mode" />
+          <img src="https://img.shields.io/badge/Facilita_o_Dia_a_Dia-16A34A?style=flat-square" alt="Produtividade" />
+          <img src="https://img.shields.io/badge/%F0%9F%94%BD_Ver_detalhes_completos-1E293B?style=flat-square" alt="Ver detalhes" />
+        </summary>
+        <br/>
+        <hr/>
+        <p>
+          O <b>ExIntegrakao</b> é uma solução desktop autônoma (<b>Launcher + Instalador de 1 Clique</b>) desenvolvida para <b>facilitar muito o dia a dia dos colaboradores de RH, recrutamento e TI</b> — eliminando de vez provas perdidas, modelos sobrescritos por engano e trabalho manual de organização a cada nova entrevista ou integração.
+        </p>
+        <h4>⚙️ Automação Nativa do Microsoft Excel (<code>COM AppEvents + Win32</code>)</h4>
+        <ul>
+          <li><b>Proteção Total dos Modelos Originais:</b> templates em <code>Templates/</code> permanecem <code>ReadOnly</code> e nunca são abertos diretamente; o sistema gera automaticamente uma cópia nomeada com o candidato em <code>Provas Feitas/</code> com prevenção contra sobrescrita.</li>
+          <li><b>Salvamento Automático à Prova de Falhas:</b> intercepta <code>WorkbookSheetDeactivate</code> (salva silenciosamente a cada troca de aba) e <code>WorkbookBeforeClose</code> (força <code>Save()</code> mesmo se o candidato clicar direto no <b>"X"</b> sem salvar), usando <code>IsWindow</code> Win32 para nunca conflitar com digitação em célula.</li>
+          <li><b>Padronização Instantânea:</b> posiciona automaticamente a planilha na <b>1ª aba visível e célula <code>A1</code></b>, acompanhada de cronômetro ao vivo e botão de finalização segura.</li>
+        </ul>
+        <h4>🔐 Segurança, Auditoria &amp; Experiência Desktop (<code>.NET 10 Self-Contained</code>)</h4>
+        <ul>
+          <li><b>Área Administrativa Protegida (<code>🔒</code> SHA-256):</b> acesso restrito às pastas de avaliações concluídas e templates, com gerenciamento e redefinição de senha integrados.</li>
+          <li><b>Auditoria Automática (JSON &amp; CSV):</b> grava ID, candidato, avaliação, arquivo salvo, horários e duração em segundos em <code>banco_provas.json</code> e <code>historico_provas.csv</code>.</li>
+          <li><b>Modo Claro/Noturno &amp; Instalação em 1 Clique:</b> barra de título própria (<code>ThemedTitleBar</code>) e diálogos temáticos compatíveis com <b>Windows 10 IoT, 10 e 11</b>, além de instalador único com modo silencioso (<code>--silent-install</code>) e autoteste (<code>--self-test</code>).</li>
+        </ul>
+        <p>
+          <a href="https://github.com/RROliSil/ExIntegrakao">
+            <img src="https://img.shields.io/badge/Ver_Repositório-RROliSil%2FExIntegrakao-107C41?style=for-the-badge&logo=github&logoColor=white" alt="Repositório ExIntegrakao" />
+          </a>
+          <a href="https://github.com/RROliSil/ExIntegrakao/blob/main/DOCUMENTACAO_SISTEMA.txt">
+            <img src="https://img.shields.io/badge/Documentação-Regras_de_Negócio-0EA5E9?style=for-the-badge" alt="Documentação ExIntegrakao" />
+          </a>
+        </p>
+      </details>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ========================================================= -->
+<!-- CARD 4: SCANNER                                           -->
+<!-- ========================================================= -->
+<table width="100%">
+  <tr>
+    <td>
+      <details>
+        <summary>
+          <img src="https://raw.githubusercontent.com/RROliSil/Scanner/main/assets/icon.png" width="32" align="absmiddle" alt="Scanner OCR Logo" />
+          &nbsp;<strong>Scanner — Robô OCR de Classificação &amp; Organização de Termos de TI</strong>
+          <br/><br/>
+          Serviço autônomo que facilita drasticamente a rotina dos colaboradores: basta digitalizar no scanner para o robô girar, converter em PDF pesquisável (Ctrl+F), renomear e arquivar automaticamente.
+          <br/><br/>
+          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+          <img src="https://img.shields.io/badge/Tesseract_OCR_v5-0EA5E9?style=flat-square" alt="Tesseract OCR" />
+          <img src="https://img.shields.io/badge/Watchdog-10B981?style=flat-square" alt="Watchdog" />
+          <img src="https://img.shields.io/badge/PDF_Pesquisável-6366F1?style=flat-square" alt="PDF Pesquisável" />
+          <img src="https://img.shields.io/badge/Unittest-22C55E?style=flat-square" alt="Unittest" />
+          <img src="https://img.shields.io/badge/Facilita_o_Dia_a_Dia-16A34A?style=flat-square" alt="Produtividade" />
+          <img src="https://img.shields.io/badge/%F0%9F%94%BD_Ver_detalhes_completos-1E293B?style=flat-square" alt="Ver detalhes" />
+        </summary>
+        <br/>
+        <hr/>
+        <p>
+          O <b>Scanner</b> é um robô de automação documental em segundo plano projetado para <b>facilitar muito o dia a dia dos colaboradores de TI e Administrativo</b> — eliminando a tarefa repetitiva de abrir, rotacionar, ler, renomear manualmente e organizar dezenas de termos de responsabilidade e devolução digitalizados toda semana.
+        </p>
+        <h4>🧠 Inteligência Documental &amp; OCR (<code>Tesseract v5 + Poppler + pypdf</code>)</h4>
+        <ul>
+          <li><b>Leitura Híbrida, Auto-Rotação &amp; PDF Pesquisável:</b> lê texto nativo quando presente ou aplica OCR (<code>por + osd</code>), corrige automaticamente páginas viradas (<code>90° / 180° / 270°</code>) e embute camada de texto pesquisável (<code>Ctrl+F</code>) no arquivo final.</li>
+          <li><b>Validação Rigorosa de Escopo:</b> diferencia com precisão <b>Termos de Entrega</b> e <b>Termos de Devolução</b>, isolando automaticamente documentos fora do escopo (Ordens de Serviço, Evidências de Dano, Boas-Vindas) na pasta de quarentena (<code>NAO_TERMO_</code>, <code>ILEGIVEL_</code>, <code>REVISAR_</code>).</li>
+          <li><b>Identificação de Ativos &amp; Higienização de Nomes:</b> detecta automaticamente o equipamento (<b>Notebook, Celular, Coletor, Tablet, Desktop, Monitor</b>), limpa ruídos de OCR, normaliza capitalização em português e gera nomes padronizados anti-colisão com data extraída do documento.</li>
+        </ul>
+        <h4>🛡️ Arquitetura Resiliente em Segundo Plano (<code>Watchdog + Windows Mutex</code>)</h4>
+        <ul>
+          <li><b>Execução Silenciosa &amp; Instância Única:</b> roda invisível na inicialização do Windows (<code>pythonw.exe</code> via VBS) com <b>Windows Named Mutex</b> impedindo duplicidade, fila assíncrona (<code>queue.Queue</code>), debounce e varredura periódica de contingência a cada 5 minutos.</li>
+          <li><b>Qualidade, Configurabilidade &amp; Testes:</b> 100% parametrizável via <code>config.json</code> (incluindo lista de nomes corporativos ignorados), logs rotativos em UTF-8, CLI de reprocessamento (<code>--reprocessar-revisao</code>) e <b>19 testes unitários automatizados</b> (<code>unittest</code>).</li>
+        </ul>
+        <p>
+          <a href="https://github.com/RROliSil/Scanner">
+            <img src="https://img.shields.io/badge/Ver_Repositório-RROliSil%2FScanner-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="Repositório Scanner" />
+          </a>
+          <a href="https://github.com/RROliSil/Scanner/blob/main/REGRAS_NEGOCIO_ARQUITETURA.txt">
+            <img src="https://img.shields.io/badge/Documentação-Regras_de_Negócio-0EA5E9?style=for-the-badge" alt="Documentação Scanner" />
+          </a>
+        </p>
+      </details>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ========================================================= -->
+<!-- CARD 5: ROGUE FROG                                        -->
 <!-- ========================================================= -->
 <table width="100%">
   <tr>
