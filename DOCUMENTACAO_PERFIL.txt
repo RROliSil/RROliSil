@@ -1,6 +1,6 @@
 ================================================================================
 DOCUMENTACAO DO PERFIL GITHUB - RROliSil (https://github.com/RROliSil)
-Data de Atualizacao: 09/12/2026
+Data de Atualizacao: 10/12/2026
 ================================================================================
 
 1. OBJETIVO DO REPOSITORIO
@@ -25,6 +25,9 @@ o portfolio de projetos em destaque, tech stack e estatisticas do desenvolvedor.
   3. ExIntegrakao (Central desktop C#/.NET 10 para avaliacoes praticas de Excel)
   4. Scanner (Robo OCR autonomo em Python para organizacao de termos de TI)
   5. Rogue Frog (Jogo Roguelike Arcade Mobile Android publicado na Google Play)
+- Secao de Estatisticas do GitHub:
+  Exibe exclusivamente o card "Most Used Languages" (Top Languages), sem os
+  cards de GitHub Stats e GitHub Streak.
 
 3. POLITICA DE PRIVACIDADE DO PORTFOLIO
 --------------------------------------------------------------------------------
