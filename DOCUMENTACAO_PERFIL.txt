@@ -1,6 +1,6 @@
 ================================================================================
 DOCUMENTACAO DO PERFIL GITHUB - RROliSil (https://github.com/RROliSil)
-Data de Atualizacao: 10/12/2026
+Data de Atualizacao: 11/12/2026
 ================================================================================
 
 1. OBJETIVO DO REPOSITORIO
@@ -21,8 +21,8 @@ o portfolio de projetos em destaque, tech stack e estatisticas do desenvolvedor.
      for-the-badge apontando para repositorio e documentacao tecnica.
 - Ordem oficial dos cards em destaque:
   1. Regz App (SaaS Full-Stack Cloud-Native 24/7)
-  2. NatalBonecos (Ferramenta desktop Python para montagem frente e verso 300 DPI)
-  3. ExIntegrakao (Central desktop C#/.NET 10 para avaliacoes praticas de Excel)
+  2. IZIEdit (Editor visual desktop multi-modulo em Python: Bonecos de Natal 300 DPI e Cartoes de Aniversario)
+  3. TestCenter (Central desktop C#/.NET 10 para avaliacoes praticas de Excel)
   4. Scanner (Robo OCR autonomo em Python para organizacao de termos de TI)
   5. Rogue Frog (Jogo Roguelike Arcade Mobile Android publicado na Google Play)
 - Secao de Estatisticas do GitHub:
@@ -34,7 +34,7 @@ o portfolio de projetos em destaque, tech stack e estatisticas do desenvolvedor.
 - Nenhum repositorio publico ou card do perfil deve conter nomes de empresas
   privadas, logotipos corporativos internos, senhas reais de producao, CNPJs ou
   nomes reais de colaboradores.
-- Todos os projetos de produtividade corporativa (NatalBonecos, ExIntegrakao e
+- Todos os projetos de produtividade corporativa (IZIEdit, TestCenter e
   Scanner) utilizam identidade visual generica, configuracoes parametrizaveis e
   dados ficticios em testes e documentacao.
 

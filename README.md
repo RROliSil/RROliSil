@@ -83,49 +83,48 @@
 <br/>
 
 <!-- ========================================================= -->
-<!-- CARD 2: NATALBONECOS                                      -->
+<!-- CARD 2: IZIEDIT                                           -->
 <!-- ========================================================= -->
 <table width="100%">
   <tr>
     <td>
       <details>
         <summary>
-          <img src="https://raw.githubusercontent.com/RROliSil/NatalBonecos/main/assets/icon.png" width="32" align="absmiddle" alt="NatalBonecos Logo" />
-          &nbsp;<strong>NatalBonecos — Montador Frente e Verso de Bonecos de Natal (Desktop)</strong>
+          <img src="https://raw.githubusercontent.com/RROliSil/NatalBonecos/main/assets/icon.png" width="32" align="absmiddle" alt="IZIEdit Logo" />
+          &nbsp;<strong>IZIEdit — Editor Visual Multi-Módulo para RH &amp; Endomarketing (Desktop)</strong>
           <br/><br/>
-          Ferramenta desktop criada para facilitar muito o dia a dia dos colaboradores: arraste fotos e gere PDFs 300 DPI frente e verso alinhados sem precisar de softwares de design.
+          Ferramenta desktop multi-módulo criada para facilitar muito o dia a dia dos colaboradores: monte bonecos frente e verso 300 DPI e cartões comemorativos de aniversário sem precisar de softwares de design.
           <br/><br/>
           <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
           <img src="https://img.shields.io/badge/CustomTkinter-1F6AA5?style=flat-square" alt="CustomTkinter" />
-          <img src="https://img.shields.io/badge/Pillow-0EA5E9?style=flat-square" alt="Pillow" />
+          <img src="https://img.shields.io/badge/Pillow_%2B_NumPy-0EA5E9?style=flat-square" alt="Pillow e NumPy" />
           <img src="https://img.shields.io/badge/ReportLab_PDF_300_DPI-EF4444?style=flat-square" alt="ReportLab PDF 300 DPI" />
-          <img src="https://img.shields.io/badge/PyInstaller_.EXE-10b981?style=flat-square" alt="PyInstaller" />
+          <img src="https://img.shields.io/badge/PyInstaller_%2B_Inno_Setup-10b981?style=flat-square" alt="PyInstaller e Inno Setup" />
           <img src="https://img.shields.io/badge/Facilita_o_Dia_a_Dia-16A34A?style=flat-square" alt="Produtividade" />
           <img src="https://img.shields.io/badge/%F0%9F%94%BD_Ver_detalhes_completos-1E293B?style=flat-square" alt="Ver detalhes" />
         </summary>
         <br/>
         <hr/>
         <p>
-          O <b>NatalBonecos</b> é uma ferramenta criada para <b>facilitar muito o dia a dia dos colaboradores</b> em ações de RH, endomarketing e confraternizações — eliminando horas de edição manual em programas gráficos (como Affinity ou Photoshop) e permitindo que qualquer pessoa monte e imprima bonecos personalizados frente e verso em poucos segundos.
+          O <b>IZIEdit</b> é uma suíte desktop offline e modular criada para <b>facilitar muito o dia a dia dos colaboradores</b> em ações de RH, endomarketing e confraternizações — eliminando horas de edição manual em programas gráficos (como Affinity ou Photoshop) e permitindo que qualquer pessoa crie artes prontas para impressão ou redes sociais em poucos segundos.
         </p>
-        <h4>🎨 Experiência Prática &amp; Produtividade (<code>CustomTkinter + TkinterDnD2</code>)</h4>
+        <h4>🧩 Arquitetura Multi-Módulo &amp; Tela Home (<code>CustomTkinter + TkinterDnD2</code>)</h4>
         <ul>
-          <li><b>Grade 2x2 com Drag &amp; Drop:</b> 4 slots independentes com arrastar e soltar fotos ou seleção por clique, permitindo repetir ou combinar personagens livremente.</li>
-          <li><b>12 Opções de Templates Combináveis:</b> 4 personagens base (<b>Papai Noel, Duende, Grinch e Árvore de Natal</b>), incluindo versões prontas com mensagens festivas (<i>"Boas festas !"</i> e <i>"Feliz Natal !"</i>) cujo texto permanece legível mesmo no verso espelhado.</li>
-          <li><b>Ajuste Interativo Duplo (Foto &amp; Molde):</b> controle fino de posição, zoom, rotação (<code>-30°</code> a <code>+30°</code>), espelhamento horizontal, correção automática de orientação <b>EXIF</b> de fotos de celular e edição ao vivo da máscara oval do rosto.</li>
+          <li><b>Navegação Unificada:</b> tela inicial (<code>Home</code>) com miniaturas clicáveis de cada módulo sincronizadas com um seletor dropdown na barra superior, adaptando automaticamente os controles da interface ao módulo ativo.</li>
+          <li><b>Módulo Bonecos de Natal (Duplex 300 DPI):</b> grade 2x2 com Drag &amp; Drop em 4 slots independentes, 12 opções combináveis de templates (4 personagens base + versões com mensagens festivas legíveis no verso), ajuste duplo (Foto e Molde oval), correção automática de orientação <b>EXIF</b>, alinhamento Frente &amp; Verso automático (4 ou 1 por folha A4) e guias vetoriais de corte (<code>~3 mm</code>).</li>
+          <li><b>Módulo Aniversário (Cartões Comemorativos):</b> preview interativo <code>9:16</code> em tempo real otimizado com cache (<code>&lt; 1 ms/quadro</code>), moldura dourada arredondada com anti-aliasing 2x e sombra projetada, edição ao vivo de <b>Nome</b> (com auto-redimensionamento de fonte) e <b>Data</b> (máscara automática flexível <code>DD/MM/AA</code> a <code>DD/MM/AAAA</code>).</li>
         </ul>
-        <h4>🖨️ Motor Gráfico &amp; Impressão Duplex Perfeita (<code>Pillow + ReportLab</code>)</h4>
+        <h4>🖨️ Motor Gráfico, Exportação &amp; Distribuição Offline (<code>Pillow + NumPy + ReportLab</code>)</h4>
         <ul>
-          <li><b>Alinhamento Frente &amp; Verso Automático (300 DPI):</b> gera PDF A4 com 4 bonecos por folha (trocando colunas e espelhando a Página 2 automaticamente para encaixe exato na impressão frente e verso) ou 1 por folha (8 páginas).</li>
-          <li><b>Guias Vetoriais de Corte (~3 mm):</b> contorno pontilhado decorativo ao redor de todo o boneco (chapéu, rosto e corpo) para facilitar o recorte manual e disfarçar microdesvios da impressora.</li>
-          <li><b>100% Offline &amp; Portátil:</b> empacotável em executável único (<code>.exe</code> via PyInstaller), pronto para qualquer colaborador usar sem instalações complexas.</li>
+          <li><b>Exportação em Alta Resolução &amp; Copiar com 1 Clique:</b> gera <b>PNG e PDF 300 DPI (<code>1536×2752 px</code>)</b> sem margens brancas para compartilhamento digital ou impressão, além do botão <b>Copiar Imagem</b> (<code>CF_DIB</code> nativo do Windows para colar direto com <code>Ctrl+V</code> no WhatsApp, Teams ou e-mail).</li>
+          <li><b>100% Offline, Portátil &amp; Instalador Windows:</b> empacotado em executável único (<code>.exe</code> via <b>PyInstaller</b>) e instalador próprio (<b>Inno Setup 6</b>) sem exigir permissão de administrador, com atalhos automáticos e desinstalador nativo.</li>
         </ul>
         <p>
           <a href="https://github.com/RROliSil/NatalBonecos">
-            <img src="https://img.shields.io/badge/Ver_Repositório-RROliSil%2FNatalBonecos-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="Repositório NatalBonecos" />
+            <img src="https://img.shields.io/badge/Ver_Repositório-IZIEdit-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="Repositório IZIEdit" />
           </a>
           <a href="https://github.com/RROliSil/NatalBonecos/blob/main/ESTRUTURA_E_REGRAS_DE_NEGOCIO.txt">
-            <img src="https://img.shields.io/badge/Documentação-Regras_de_Negócio-0EA5E9?style=for-the-badge" alt="Documentação NatalBonecos" />
+            <img src="https://img.shields.io/badge/Documentação-Regras_de_Negócio-0EA5E9?style=for-the-badge" alt="Documentação IZIEdit" />
           </a>
         </p>
       </details>
@@ -136,15 +135,15 @@
 <br/>
 
 <!-- ========================================================= -->
-<!-- CARD 3: EXINTEGRAKAO                                      -->
+<!-- CARD 3: TESTCENTER                                        -->
 <!-- ========================================================= -->
 <table width="100%">
   <tr>
     <td>
       <details>
         <summary>
-          <img src="https://raw.githubusercontent.com/RROliSil/ExIntegrakao/main/assets/icon.png" width="32" align="absmiddle" alt="ExIntegrakao Logo" />
-          &nbsp;<strong>ExIntegrakao — Central Automatizada de Avaliações de Excel (Desktop .NET)</strong>
+          <img src="https://raw.githubusercontent.com/RROliSil/ExIntegrakao/main/assets/icon.png" width="32" align="absmiddle" alt="TestCenter Logo" />
+          &nbsp;<strong>TestCenter — Central Automatizada de Avaliações de Excel (Desktop .NET)</strong>
           <br/><br/>
           Ferramenta construída para facilitar muito o dia a dia das equipes de RH e recrutamento, automatizando provas práticas de Excel com proteção total dos templates e salvamento automático via COM.
           <br/><br/>
@@ -159,7 +158,7 @@
         <br/>
         <hr/>
         <p>
-          O <b>ExIntegrakao</b> é uma solução desktop autônoma (<b>Launcher + Instalador de 1 Clique</b>) desenvolvida para <b>facilitar muito o dia a dia dos colaboradores de RH, recrutamento e TI</b> — eliminando de vez provas perdidas, modelos sobrescritos por engano e trabalho manual de organização a cada nova entrevista ou integração.
+          O <b>TestCenter</b> é uma solução desktop autônoma (<b>Launcher + Instalador de 1 Clique</b>) desenvolvida para <b>facilitar muito o dia a dia dos colaboradores de RH, recrutamento e TI</b> — eliminando de vez provas perdidas, modelos sobrescritos por engano e trabalho manual de organização a cada nova entrevista ou integração.
         </p>
         <h4>⚙️ Automação Nativa do Microsoft Excel (<code>COM AppEvents + Win32</code>)</h4>
         <ul>
@@ -175,10 +174,10 @@
         </ul>
         <p>
           <a href="https://github.com/RROliSil/ExIntegrakao">
-            <img src="https://img.shields.io/badge/Ver_Repositório-RROliSil%2FExIntegrakao-107C41?style=for-the-badge&logo=github&logoColor=white" alt="Repositório ExIntegrakao" />
+            <img src="https://img.shields.io/badge/Ver_Repositório-TestCenter-107C41?style=for-the-badge&logo=github&logoColor=white" alt="Repositório TestCenter" />
           </a>
           <a href="https://github.com/RROliSil/ExIntegrakao/blob/main/DOCUMENTACAO_SISTEMA.txt">
-            <img src="https://img.shields.io/badge/Documentação-Regras_de_Negócio-0EA5E9?style=for-the-badge" alt="Documentação ExIntegrakao" />
+            <img src="https://img.shields.io/badge/Documentação-Regras_de_Negócio-0EA5E9?style=for-the-badge" alt="Documentação TestCenter" />
           </a>
         </p>
       </details>
