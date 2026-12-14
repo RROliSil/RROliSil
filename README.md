@@ -90,7 +90,7 @@
     <td>
       <details>
         <summary>
-          <img src="https://raw.githubusercontent.com/RROliSil/NatalBonecos/main/assets/icon.png" width="32" align="absmiddle" alt="IZIEdit Logo" />
+          <img src="https://raw.githubusercontent.com/RROliSil/RROliSil/main/assets/iziedit.png" width="32" align="absmiddle" alt="IZIEdit Logo" />
           &nbsp;<strong>IZIEdit — Editor Visual Multi-Módulo para RH &amp; Endomarketing (Desktop)</strong>
           <br/><br/>
           Ferramenta desktop multi-módulo criada para facilitar muito o dia a dia dos colaboradores: monte bonecos frente e verso 300 DPI e cartões comemorativos de aniversário sem precisar de softwares de design.
