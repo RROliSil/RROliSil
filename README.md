@@ -120,10 +120,10 @@
           <li><b>100% Offline, Portátil &amp; Instalador Windows:</b> empacotado em executável único (<code>.exe</code> via <b>PyInstaller</b>) e instalador próprio (<b>Inno Setup 6</b>) sem exigir permissão de administrador, com atalhos automáticos e desinstalador nativo.</li>
         </ul>
         <p>
-          <a href="https://github.com/RROliSil/NatalBonecos">
-            <img src="https://img.shields.io/badge/Ver_Repositório-IZIEdit-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="Repositório IZIEdit" />
+          <a href="https://github.com/RROliSil/IZIEdit">
+            <img src="https://img.shields.io/badge/Ver_Repositório-RROliSil%2FIZIEdit-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="Repositório IZIEdit" />
           </a>
-          <a href="https://github.com/RROliSil/NatalBonecos/blob/main/ESTRUTURA_E_REGRAS_DE_NEGOCIO.txt">
+          <a href="https://github.com/RROliSil/IZIEdit/blob/main/ESTRUTURA_E_REGRAS_DE_NEGOCIO.txt">
             <img src="https://img.shields.io/badge/Documentação-Regras_de_Negócio-0EA5E9?style=for-the-badge" alt="Documentação IZIEdit" />
           </a>
         </p>
@@ -142,7 +142,7 @@
     <td>
       <details>
         <summary>
-          <img src="https://raw.githubusercontent.com/RROliSil/ExIntegrakao/main/assets/icon.png" width="32" align="absmiddle" alt="TestCenter Logo" />
+          <img src="https://raw.githubusercontent.com/RROliSil/TestCenter/main/assets/icon.png" width="32" align="absmiddle" alt="TestCenter Logo" />
           &nbsp;<strong>TestCenter — Central Automatizada de Avaliações de Excel (Desktop .NET)</strong>
           <br/><br/>
           Ferramenta construída para facilitar muito o dia a dia das equipes de RH e recrutamento, automatizando provas práticas de Excel com proteção total dos templates e salvamento automático via COM.
@@ -173,10 +173,10 @@
           <li><b>Modo Claro/Noturno &amp; Instalação em 1 Clique:</b> barra de título própria (<code>ThemedTitleBar</code>) e diálogos temáticos compatíveis com <b>Windows 10 IoT, 10 e 11</b>, além de instalador único com modo silencioso (<code>--silent-install</code>) e autoteste (<code>--self-test</code>).</li>
         </ul>
         <p>
-          <a href="https://github.com/RROliSil/ExIntegrakao">
-            <img src="https://img.shields.io/badge/Ver_Repositório-TestCenter-107C41?style=for-the-badge&logo=github&logoColor=white" alt="Repositório TestCenter" />
+          <a href="https://github.com/RROliSil/TestCenter">
+            <img src="https://img.shields.io/badge/Ver_Repositório-RROliSil%2FTestCenter-107C41?style=for-the-badge&logo=github&logoColor=white" alt="Repositório TestCenter" />
           </a>
-          <a href="https://github.com/RROliSil/ExIntegrakao/blob/main/DOCUMENTACAO_SISTEMA.txt">
+          <a href="https://github.com/RROliSil/TestCenter/blob/main/DOCUMENTACAO_SISTEMA.txt">
             <img src="https://img.shields.io/badge/Documentação-Regras_de_Negócio-0EA5E9?style=for-the-badge" alt="Documentação TestCenter" />
           </a>
         </p>
