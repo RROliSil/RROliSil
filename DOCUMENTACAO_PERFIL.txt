@@ -1,6 +1,6 @@
 ================================================================================
 DOCUMENTACAO DO PERFIL GITHUB - RROliSil (https://github.com/RROliSil)
-Data de Atualizacao: 14/12/2026
+Data de Atualizacao: 21/12/2026
 ================================================================================
 
 1. OBJETIVO DO REPOSITORIO
@@ -21,10 +21,11 @@ o portfolio de projetos em destaque, tech stack e estatisticas do desenvolvedor.
      for-the-badge apontando para repositorio e documentacao tecnica.
 - Ordem oficial dos cards em destaque:
   1. Regz App (SaaS Full-Stack Cloud-Native 24/7)
-  2. IZIEdit (Editor visual desktop multi-modulo em Python: Bonecos de Natal 300 DPI e Cartoes de Aniversario)
-  3. TestCenter (Central desktop C#/.NET 10 para avaliacoes praticas de Excel)
-  4. Scanner (Robo OCR autonomo em Python para organizacao de termos de TI)
-  5. Rogue Frog (Jogo Roguelike Arcade Mobile Android publicado na Google Play)
+  2. HelpDesk TI (Central de Chamados de T.I. & Portal Multi-Tenant em Java 17 + Spring Boot 4 + Angular 21)
+  3. IZIEdit (Editor visual desktop multi-modulo em Python: Bonecos de Natal 300 DPI e Cartoes de Aniversario)
+  4. TestCenter (Central desktop C#/.NET 10 para avaliacoes praticas de Excel)
+  5. Scanner (Robo OCR autonomo em Python para organizacao de termos de TI)
+  6. Rogue Frog (Jogo Roguelike Arcade Mobile Android publicado na Google Play)
 - Secao de Estatisticas do GitHub:
   Exibe exclusivamente o card "Most Used Languages" (Top Languages), sem os
   cards de GitHub Stats e GitHub Streak.

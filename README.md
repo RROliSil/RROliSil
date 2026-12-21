@@ -83,7 +83,60 @@
 <br/>
 
 <!-- ========================================================= -->
-<!-- CARD 2: IZIEDIT                                           -->
+<!-- CARD 2: HELPDESK TI (JAVA + ANGULAR)                      -->
+<!-- ========================================================= -->
+<table width="100%">
+  <tr>
+    <td>
+      <details>
+        <summary>
+          <img src="https://raw.githubusercontent.com/RROliSil/RROliSil/main/assets/helpdesk-ti.svg" width="32" align="absmiddle" alt="HelpDesk TI Logo" />
+          &nbsp;<strong>HelpDesk TI — Central de Chamados de T.I. &amp; Portal Multi-Tenant (Java + Angular)</strong>
+          <br/><br/>
+          Sistema Full-Stack de Service Desk para abertura e atendimento de chamados de T.I. com SLA automático, governança de acessos, licenciamento Master e auditoria.
+          <br/><br/>
+          <img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17" />
+          <img src="https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 4" />
+          <img src="https://img.shields.io/badge/Angular_21-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular 21" />
+          <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+          <img src="https://img.shields.io/badge/JWT_%2B_Multi--Tenant-6366F1?style=flat-square" alt="JWT Multi-Tenant" />
+          <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+          <img src="https://img.shields.io/badge/%F0%9F%94%BD_Ver_detalhes_completos-1E293B?style=flat-square" alt="Ver detalhes" />
+        </summary>
+        <br/>
+        <hr/>
+        <p>
+          O <b>HelpDesk TI</b> é uma plataforma corporativa de Service Desk desenvolvida em monorepo <b>Java Spring Boot + Angular</b> para centralizar solicitações de suporte de T.I., controlar prazos de <b>SLA</b> por prioridade e oferecer governança completa com <b>Administração</b> e <b>Portal Super Admin Master</b>.
+        </p>
+        <h4>💻 Engenharia de Frontend (<code>Angular 21 + Standalone Components + Signals</code>)</h4>
+        <ul>
+          <li><b>Central de Chamados &amp; Atendimento:</b> abertura de chamados por solicitantes, filtros por status/prioridade/protocolo, ação rápida para técnicos assumirem tickets, tela de detalhe com timeline de comentários públicos e <b>notas internas de T.I.</b> e controle de categorias.</li>
+          <li><b>Administração &amp; Portal Super Admin Master:</b> módulo <code>/administracao</code> (gestão de perfis, validade de senha de 30 dias com renovação e logs de auditoria) e portal isolado <code>/superadmin</code> com grid de empresas clientes (exclusão protegida digitando <code>SIM</code>), emissão/renovação/desvínculo de licenças Master e cadastro de usuários por empresa.</li>
+          <li><b>Design System Multi-Tema &amp; Responsivo:</b> 3 temas sincronizados (<b>Deep Indigo Glassmorphism, Claro e Escuro</b>), sidebar recolhível com Drawer mobile e proxy reverso via Nginx em produção.</li>
+        </ul>
+        <h4>⚙️ Engenharia de Backend &amp; Governança (<code>Java 17 + Spring Boot 4 + PostgreSQL</code>)</h4>
+        <ul>
+          <li><b>Autenticação JWT &amp; 4 Perfis de Acesso:</b> segurança stateless com <b>Spring Security + BCrypt</b> separando permissões de <code>SOLICITANTE</code>, <code>TECNICO</code>, <code>ADMIN</code> e <code>SUPER_ADMIN</code> (com validação dupla no frontend e backend).</li>
+          <li><b>Motor de SLA, Licenciamento &amp; Auditoria:</b> protocolo único (<code>TI-AAAA-NNNN</code>), cálculo automático de <b>SLA limite</b> (<code>Crítica 4h</code>, <code>Alta 8h</code>, <code>Média 24h</code>, <code>Baixa 48h</code>), gestão de chaves de licença por empresa, trilha de <b>Logs de Auditoria</b>, documentação <b>Swagger/OpenAPI</b> e base de conhecimento estruturada em <b>Obsidian</b> (<code>cerebro/</code>).</li>
+          <li><b>Docker &amp; Dev Instantâneo:</b> <code>docker-compose.yml</code> pronto para <b>Portainer.io</b> (PostgreSQL 16 + Backend + Frontend Nginx) e perfil local <code>dev</code> com banco H2 e contas de teste pré-carregadas.</li>
+        </ul>
+        <p>
+          <a href="https://github.com/RROliSil/JAVAANG">
+            <img src="https://img.shields.io/badge/Ver_Repositório-RROliSil%2FJAVAANG-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Repositório HelpDesk TI" />
+          </a>
+          <a href="https://github.com/RROliSil/JAVAANG/blob/main/cerebro/00%20-%20Home.md">
+            <img src="https://img.shields.io/badge/Documentação-Cérebro_Obsidian-0EA5E9?style=for-the-badge" alt="Documentação HelpDesk TI" />
+          </a>
+        </p>
+      </details>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ========================================================= -->
+<!-- CARD 3: IZIEDIT                                           -->
 <!-- ========================================================= -->
 <table width="100%">
   <tr>
@@ -296,8 +349,8 @@
 
 | Categoria | Tecnologias |
 | :--- | :--- |
-| **Frontend & Web** | ![React](https://img.shields.io/badge/React_18-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Backend & Bancos** | ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) |
+| **Frontend & Web** | ![React](https://img.shields.io/badge/React_18-61DAFB?style=flat-square&logo=react&logoColor=black) ![Angular](https://img.shields.io/badge/Angular_21-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Backend & Bancos** | ![Java](https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) |
 | **Cloud & DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 | **Mobile & Publicação** | ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor_7-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white) ![Google Play Console](https://img.shields.io/badge/Play_Console-414141?style=flat-square&logo=google-play&logoColor=white) ![AdMob](https://img.shields.io/badge/Google_AdMob-EA4335?style=flat-square&logo=google-admob&logoColor=white) |
 
