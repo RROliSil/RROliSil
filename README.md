@@ -25,7 +25,61 @@
 <br/>
 
 <!-- ========================================================= -->
-<!-- CARD 1 (DESTAQUE PRINCIPAL): REGZ APP                     -->
+<!-- CARD 1 (DESTAQUE PRINCIPAL): ERP RPA — CT-e AVULSO        -->
+<!-- ========================================================= -->
+<table width="100%">
+  <tr>
+    <td>
+      <details>
+        <summary>
+          <img src="https://raw.githubusercontent.com/RROliSil/RROliSil/main/assets/erp-rpa-cte.png" width="32" align="absmiddle" alt="ERP RPA CT-e Logo" />
+          &nbsp;<strong>ERP RPA — Automação de Lançamento de CT-e Avulso (RemoteApp / RDP)</strong>
+          <br/><br/>
+          Robô RPA em Python para automação fiscal de lançamento de CT-e Avulso em ERP legado via Windows RemoteApp/RDP — com Visão Computacional (OpenCV), OCR nativo Windows, Excel COM e modo autônomo/assistido.
+          <br/><br/>
+          <img src="https://img.shields.io/badge/Python_3-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3" />
+          <img src="https://img.shields.io/badge/OpenCV_%2B_mss-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+          <img src="https://img.shields.io/badge/WinRT_OCR-0078D6?style=flat-square&logo=windows&logoColor=white" alt="WinRT OCR" />
+          <img src="https://img.shields.io/badge/Excel_COM_%2B_OpenPyXL-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel COM" />
+          <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+          <img src="https://img.shields.io/badge/PyInstaller_.exe-10b981?style=flat-square" alt="PyInstaller" />
+          <img src="https://img.shields.io/badge/%F0%9F%94%BD_Ver_detalhes_completos-1E293B?style=flat-square" alt="Ver detalhes" />
+        </summary>
+        <br/>
+        <hr/>
+        <p>
+          O <b>ERP RPA CT-e Automation</b> automatiza de ponta a ponta o lançamento fiscal de <b>CT-e Avulso</b> em um ERP desktop legado hospedado em <b>Windows RemoteApp / RDP</b> (onde ferramentas tradicionais de UI Automation não enxergam os controles internos), eliminando horas de digitação manual repetitiva com múltiplas camadas de segurança.
+        </p>
+        <h4>🤖 Engenharia de RPA &amp; Visão Computacional (<code>Python + OpenCV + WinRT OCR</code>)</h4>
+        <ul>
+          <li><b>Calibração por Coordenadas Normalizadas:</b> calibração rápida de 2 pontos da janela do formulário (<code>FIRFOREG</code>), adaptando todos os 30+ campos automaticamente a qualquer posição, resolução ou escala DPI.</li>
+          <li><b>OCR Nativo Windows (<code>Windows.Media.Ocr</code>):</b> pré-processamento <code>4x + binarização Otsu</code> e execução silenciosa (<code>CREATE_NO_WINDOW</code>), sem instalar Tesseract e sem piscar janelas CMD.</li>
+          <li><b>Modo Assistido &amp; Modo Autônomo:</b> preenche integralmente as 3 abas (nota única ou múltiplas notas), cria e reutiliza automaticamente a Viagem do dia, clica no Disquete (com duplo clique e reforço inteligente), confirma <code>OK</code> e avança para o próximo pedido.</li>
+          <li><b>Segurança Operacional:</b> <b>guarda de movimento manual do mouse</b> (aborta instantaneamente se o operador mexer o mouse <code>&gt; 10 px</code>), parada global por <code>ESC</code>, trava de sequência anti-erro de OCR e screenshots automáticos de diagnóstico.</li>
+        </ul>
+        <h4>📊 Engenharia de Dados, Excel &amp; Governança (<code>Excel COM + SQLite + GitHub Actions</code>)</h4>
+        <ul>
+          <li><b>Agrupamento Multi-NF &amp; Regras Fiscais:</b> agrupa automaticamente múltiplas NFs por <code>Pedido de Frete</code>, ignora linhas concluídas/irregulares, trunca <code>M3</code> em 3 casas decimais (<code>Decimal ROUND_DOWN</code>, piso <code>0,001</code>) e preserva pesos exatos.</li>
+          <li><b>Escrita Segura no Excel Aberto (COM) + Pintura Automática:</b> grava o nº do CT-e direto na instância ativa do Excel preservando 100% das fórmulas matriciais dinâmicas (<code>CHOOSECOLS/FILTER</code>) e pinta as linhas <code>A:K</code> em ciclo de 3 cores por CT-e.</li>
+          <li><b>Auditoria, Empacotamento &amp; CI:</b> histórico completo e viagem diária em <b>SQLite</b> (<code>state.db</code>), executável standalone (<code>PyInstaller</code> com ícone próprio), base de conhecimento em <b>Obsidian</b> (<code>brain/</code>) e suíte de testes unitários no <b>GitHub Actions</b>.</li>
+        </ul>
+        <p>
+          <a href="https://github.com/RROliSil/erp-rpa-cte-automation">
+            <img src="https://img.shields.io/badge/Ver_Repositório-RROliSil%2Ferp--rpa--cte--automation-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Repositório ERP RPA" />
+          </a>
+          <a href="https://github.com/RROliSil/erp-rpa-cte-automation/blob/main/brain/INDEX.md">
+            <img src="https://img.shields.io/badge/Documentação-Cérebro_Obsidian-0EA5E9?style=for-the-badge" alt="Documentação ERP RPA" />
+          </a>
+        </p>
+      </details>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ========================================================= -->
+<!-- CARD 2: REGZ APP                                          -->
 <!-- ========================================================= -->
 <table width="100%">
   <tr>
