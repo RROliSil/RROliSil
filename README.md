@@ -7,7 +7,7 @@
 
 <!-- Efeito de Digitação Animado -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=25D366&center=true&vCenter=true&width=580&lines=Full-Stack+Developer+(React+%2B+Node+%2B+TS);%F0%9F%9A%80+Criador+do+Regz+App+(SaaS+24%2F7);%F0%9F%90%B8+Criador+do+Rogue+Frog+(Android);%E2%98%81%EF%B8%8F+Sistemas+Cloud%2C+APIs+%26+Multi-Banco" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=25D366&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+(React+%2B+Node+%2B+TS);%F0%9F%A4%96+Automa%C3%A7%C3%A3o+de+ERP+%26+RPA+(Python+%2B+OpenCV+%2B+OCR);%F0%9F%9A%80+Criador+do+Regz+App+(SaaS+24%2F7);%F0%9F%90%B8+Criador+do+Rogue+Frog+(Android);%E2%98%81%EF%B8%8F+Sistemas+Cloud%2C+APIs+%26+Multi-Banco" alt="Typing SVG" />
 </a>
 
 <br/><br/>
